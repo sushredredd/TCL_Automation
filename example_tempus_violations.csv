@@ -1,0 +1,3 @@
+endpoint_pin,slack_ns,clock,group
+u_top/u_core/u_reg[9]/D,-0.120,core_clk,core
+u_top/u_core/u_reg[11]/D,-0.085,core_clk,core
